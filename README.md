@@ -5,7 +5,7 @@
 #define ROWS 30
 #define COLS 60
 
-char canvas[ROWS][COL];
+char canvas[ROWS][COLS];
 
 /* Initialize canvas */
 void initCanvas()
