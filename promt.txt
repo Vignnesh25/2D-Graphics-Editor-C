@@ -1,0 +1,26 @@
+# 2D Graphics Editor in C
+
+Design and implement a menu-driven 2D Graphics Editor in C using a 2D character array as the drawing canvas. The canvas should initially be filled with the underscore (_) character, while graphical objects are represented using the asterisk (*) character.
+
+The editor should support the following operations:
+
+1. Draw geometric shapes:
+
+   * Rectangle
+   * Line
+   * Circle
+   * Triangle
+
+2. Object manipulation:
+
+   * Add objects to the canvas
+   * Delete existing objects
+   * Modify objects by updating their dimensions or coordinates
+
+3. Canvas management:
+
+   * Store the picture using a 2D character array
+   * Display the current canvas after each operation
+   * Clear and reinitialize the canvas when required
+
+The program should be menu-driven and allow the user to interactively select operations. Appropriate functions should be implemented for each shape and operation to ensure modularity and maintainability. The final output should visually represent the shapes on the console using ASCII characters.
