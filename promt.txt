@@ -1,26 +1,21 @@
-# 2D Graphics Editor in C
+Write a complete menu-driven 2D Graphics Editor program in C using a 2D character array as a drawing canvas.
+The canvas should be of size 30x60 and initially filled with the underscore (_) character. All graphical objects should be drawn using the asterisk (*) character.
 
-Design and implement a menu-driven 2D Graphics Editor in C using a 2D character array as the drawing canvas. The canvas should initially be filled with the underscore (_) character, while graphical objects are represented using the asterisk (*) character.
+The program must support the following features:
 
-The editor should support the following operations:
+Initialize and display a 2D character canvas.
+Plot individual points safely within canvas boundaries.
+Draw geometric shapes using separate functions:
+Rectangle (using coordinate, width, and height)
+Line (using Bresenham’s line drawing algorithm)
+Circle (using midpoint circle drawing algorithm)
+Triangle (by connecting three points using lines)
+Provide a menu-driven interface to:
+Draw shapes on the canvas
+Delete shapes by redrawing them using '_'
+Clear the entire canvas
+Display the current canvas state
+Exit the program
+Ensure proper boundary checking so that no drawing goes outside the canvas limits.
 
-1. Draw geometric shapes:
-
-   * Rectangle
-   * Line
-   * Circle
-   * Triangle
-
-2. Object manipulation:
-
-   * Add objects to the canvas
-   * Delete existing objects
-   * Modify objects by updating their dimensions or coordinates
-
-3. Canvas management:
-
-   * Store the picture using a 2D character array
-   * Display the current canvas after each operation
-   * Clear and reinitialize the canvas when required
-
-The program should be menu-driven and allow the user to interactively select operations. Appropriate functions should be implemented for each shape and operation to ensure modularity and maintainability. The final output should visually represent the shapes on the console using ASCII characters.
+The program should use modular programming with separate functions for each shape and operation, and continuously run until the user chooses to exit.
